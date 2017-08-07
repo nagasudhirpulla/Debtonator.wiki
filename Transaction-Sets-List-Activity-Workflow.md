@@ -22,3 +22,7 @@
 
 ### Create Transaction Set button Listener 
 * Show alertDialog to ask the new Transaction Set name string and trim it. If empty, use the default String. Create non conflicting new name using the transaction sets names list. Use this name to rename the transaction set in the database. Reload the transaction set list cursor and refetch the transaction names ArrayList.
+
+## Todos
+* Fetch total transaction set contribution, transaction set date range in the cursor
+* Duplicate Transaction set button
