@@ -9,7 +9,7 @@
 * Update get the transaction sets names ArrayList from cursor queried from content provider in an async task
 
 ### Transaction Set List Item Rename Button Listener
-* Show alertDialog to ask the rename string and trim it. Use this string to rename the transaction set in the database. Reload the transaction set list cursor and refetch the transaction names ArrayList.
+* Show alertDialog to ask the rename string and trim it. Use this string to rename the transaction set in the database. Reject rename if empty string is entered. Reload the transaction set list cursor and refetch the transaction names ArrayList.
 
 ### Transaction Set List Item Load Button Listener
 * Find the list Item row id. Set the shared Preference of current loaded transaction set to the list item rowId. Load the Home Activity.
