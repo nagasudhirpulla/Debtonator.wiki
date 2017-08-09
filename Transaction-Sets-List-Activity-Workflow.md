@@ -5,7 +5,7 @@
 
 ### Setting up loader and transaction set names array
 * First check if the current transaction set id is null. If not null, open the Home activity.
-* Fetch the transaction sets list cursor and attach it to the list view. The query fetches the transaction sets details, total transaction set contribution, transaction set date range
+* Fetch the transaction sets list cursor and attach it to the list view. The query fetches the transaction sets details, total transaction set contribution, transaction set date range. We are using *setViewBinder* to the cursor adapter to format the date and transaction set worth text views
 * Update get the transaction sets names ArrayList from cursor queried from content provider in an async task
 
 ### Transaction Set List Item Rename Button Listener
@@ -24,5 +24,5 @@
 * Show alertDialog to ask the new Transaction Set name string and trim it. If empty, use the default String. Create non conflicting new name using the transaction sets names list. Use this name to rename the transaction set in the database. Reload the transaction set list cursor and refetch the transaction names ArrayList.
 
 ## Todos
-* Fetch total transaction set contribution, transaction set date range in the cursor
+* Fetch total transaction set contribution, transaction set date range in the cursor -- done
 * Duplicate Transaction set button
