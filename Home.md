@@ -6,3 +6,4 @@ Welcome to the Debtonator wiki!
 3. Remove *Load left button* in home activity -- done
 4. Get the icons for the fabs -- done
 5. Add Transaction button in the transaction edit activity -- done
+6. Transaction edit activity not detecting only date changes
