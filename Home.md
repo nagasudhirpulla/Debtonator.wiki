@@ -2,5 +2,6 @@ Welcome to the Debtonator wiki!
 
 ## Todos
 1. Transaction List Activity *remove home button* and shut down app on *back press* -- done
-2. Transaction Edit Activity date time utc+530 issue fix
+2. Transaction Edit Activity date time utc+530 issue fix -- done
 3. Remove *Load left button* in home activity -- done
+4. Get the icons for the fabs
