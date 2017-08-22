@@ -7,3 +7,4 @@ Welcome to the Debtonator wiki!
 4. Get the icons for the fabs -- done
 5. Add Transaction button in the transaction edit activity -- done
 6. Transaction edit activity not detecting only date changes -- done
+7. Transaction categories gmail style autocomplete edit text
