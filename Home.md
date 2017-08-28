@@ -8,8 +8,8 @@ Welcome to the Debtonator wiki!
 5. Add Transaction button in the transaction edit activity -- done
 6. Transaction edit activity not detecting only date changes -- done
 7. Transaction categories gmail style autocomplete edit text -- done
-8. Person Analysis list item widths defined by weights
+8. Person Analysis list item widths defined by weights -- done
 9. Summary button in the home screen to give the transaction set analysis and highlights
 10. Person Analysis total consumption and contribution calculation from adapter function to be created in the adapter.
 11. Person Analysis list adapter calculate contribution, consumption percentage.
-12. Person Analysis sort order change functionality implementation
+12. Person Analysis sort order change functionality implementation -- done
