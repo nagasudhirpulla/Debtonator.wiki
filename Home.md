@@ -1,5 +1,8 @@
 Welcome to the Debtonator wiki!
 
+## Links
+1. Life cycle methods called on orientation change - https://stackoverflow.com/questions/6315908/which-activity-method-is-called-when-orientation-changes-occur 
+
 ## Todos
 1. Transaction List Activity *remove home button* and shut down app on *back press* -- done
 2. Transaction Edit Activity date time utc+530 issue fix -- done
