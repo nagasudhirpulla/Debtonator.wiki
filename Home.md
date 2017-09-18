@@ -3,6 +3,7 @@ Welcome to the Debtonator wiki!
 ## Links
 1. Life cycle methods called on orientation change - https://stackoverflow.com/questions/6315908/which-activity-method-is-called-when-orientation-changes-occur 
 2. MPAndroidChart line chart example https://www.studytutorial.in/android-line-chart-or-line-graph-using-mpandroid-library-tutorial , official getting started page https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started
+3. '''git push  <REMOTENAME> <LOCALBRANCHNAME>:<REMOTEBRANCHNAME>'''
 
 ## Todos
 1. Transaction List Activity *remove home button* and shut down app on *back press* -- done
